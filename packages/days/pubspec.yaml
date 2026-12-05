@@ -1,0 +1,8 @@
+name: days
+
+environment:
+  sdk: ^3.14.2
+
+resolution: workspace
+dev_dependencies:
+  test: ^1.33.0
